@@ -1,0 +1,24 @@
+{
+    "semi": false,
+    "singleQuote": true,
+    "printWidth": 180,
+    "tabWidth": 4,
+    "trailingComma": "es5",
+    "plugins": ["@ianvs/prettier-plugin-sort-imports", "prettier-plugin-tailwindcss"],
+    "importOrder": [
+        "^(react/(.*)$)|^(react$)",
+        "^(next/(.*)$)|^(next$)",
+        "<THIRD_PARTY_MODULES>",
+        "",
+        "^@/context/(.*)$",
+        "^@/pages/(.*)$",
+        "^@/components/(.*)$",
+        "^@/lib/(.*)$",
+        "^@/hooks/(.*)$",
+        "^@/utils/(.*)$",
+        "",
+        "^[./]"
+    ],
+    "importOrderSeparation": true,
+    "importOrderSortSpecifiers": true
+}
